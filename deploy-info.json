@@ -1,0 +1,9 @@
+{
+  "package": "i-educar-horario-automatico-package",
+  "composer": "buriti/i-educar-horario-automatico-package",
+  "version": "0.2.2",
+  "sha": "pending",
+  "full_sha": "pending",
+  "deployed_at": "2026-11-28T17:32:17Z",
+  "source": "github-actions"
+}
